@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora de Custos Avançada</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Calculadora de Custos Avançada</h1>
+    <form id="cost-form">
+      <label for="fixed-cost">Custo Fixo (R$):</label>
+      <input type="number" id="fixed-cost" required min="0" step="0.01" />
+
+      <label for="variable-cost">Custo Variável por unidade (R$):</label>
+      <input type="number" id="variable-cost" required min="0" step="0.01" />
+
+      <label for="quantity">Quantidade produzida:</label>
+      <input type="number" id="quantity" required min="0" step="1" />
+
+      <label for="additional-cost">Custos Adicionais (R$):</label>
+      <input type="number" id="additional-cost" value="0" min="0" step="0.01" />
+
+      <button type="submit">Calcular</button>
+    </form>
+
+    <div id="result"></div>
+
+    <h2>Histórico de Cálculos</h2>
+    <ul id="history-list"></ul>
+    <button id="clear-history-btn">Limpar Histórico</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
